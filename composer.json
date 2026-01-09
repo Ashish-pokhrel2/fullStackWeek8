@@ -1,0 +1,15 @@
+{
+    "name": "ashish/tutorial-8",
+    "autoload": {
+        "psr-4": {
+            "Ashish\\Tutorial8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ashish-pokhrel2",
+            "email": "aashish.pokhrel.12122@gmail.com"
+        }
+    ],
+    "require": {}
+}
